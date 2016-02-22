@@ -1,0 +1,127 @@
+#Abel User Guide
+
+##How to get access
+
+Apply here:
+[https://www.metacenter.no/user/application/form/notur/](https://www.metacenter.no/user/application/form/notur/)
+
+Use Feide user names if you have it. If not: create your own 7-8 letter username from your first and last name. Karin wants to be able to tell who is who, that is not doable from VI usernames.
+
+ * Organization is Veterinærinstituttet.
+ * Project is NN9305K	
+ * Resource is Abel.	
+ 
+Note, by getting a user account, you are agreeing to follow the IT regulations at the UiO, since Abel belongs to them. Please read these thoroughly:
+
+[http://www.uio.no/tjenester/it/brukernavn-passord/reglement/](http://www.uio.no/tjenester/it/brukernavn-passord/reglement/)
+  
+ * Send email to Karin, so that she can get you on the internal email list for abel users.
+
+  
+##How to access abel:
+
+###Windows:
+
+Download and install the putty program. 
+[www.putty.org](http://www.putty.org/)
+You can find a user manual for how to connect here:
+[http://support.suso.com/supki/SSH_Tutorial_for_Windows](http://support.suso.com/supki/SSH_Tutorial_for_Windows)
+
+###Mac:
+
+Use a terminal, and the command “ssh abel.uio.no”
+
+##Unix introduction sheet
+
+[http://www.ee.surrey.ac.uk/Teaching/Unix/](http://www.ee.surrey.ac.uk/Teaching/Unix/)
+  
+
+##Our project area
+
+Our project allocation is nn9305k, and the directory we live in is:
+
+/work/projects/nn9305k
+
+##On first time login
+
+Please copy this file like this, the first time you log in:
+
+cp /work/projects/nn9305k/sample_files/bash_login $HOME/.bash_login
+
+Then, log in and out again before doing anything else.
+
+Second:
+
+Go into /work/projects/nn9305k/home and create a directory which should be named with your username.
+
+I.e. if your username is your_username, do:
+
+mkdir your_username
+
+while inside the /work/projects/nn9305k/home directory
+
+##How things should be organized
+
+For things that you expect that only you will use, use the directory you created with your username.
+
+For projects that several people will access, create them in the top directory of the project, i.e. directly under nn9305k.
+
+Note: all common directories should have a README file in them, describing the purpose of the project, and who has access.
+
+Recommended directories for projects are:
+
+* data or rawdata: this is where all source data that will rarely change should go
+* analysis: all analysis should go here
+* scripts: R scripts, python scripts etc should go here
+* tmp: this is the play directory. NOTE: this directory may be emptied without warning iff we have space issues
+* logs: log files go here
+
+###Keeping raw data safe
+
+It is often desirable to ensure that nobody can even by accident overwrite or delete raw data. To ensure that raw data is write protected, do the following:
+
+chmod 444 name_of_file
+
+on all data files, that will ensure that you can’t accidentally delete them
+
+###Log files
+
+Humans are terrible at rembering what they have done. It is thus highly recommended that you write down what you have done and why; please, also include your reasoning for decisions, those can often be hard to chase up later.
+
+Log files go in the log directory. I recommend you create one per day, and that you name the file like this:
+
+year_month_date_username.txt
+
+For instance, for karinlag it could be 2016_02_22_karinlag.txt
+
+##Editor
+
+There are several editors available, however, the simplest one to use is probably nano. Type in nano on the command line, and you will see it in the terminal window.
+  
+##How to transfer files:
+
+Filezilla is a program that can be used on both on Windows and Mac. This program gives drag-and-drag transfer of files. Please remember, transfer can take a bit of time. 
+
+
+##Software
+
+Most of the things you are likely to use are already installed. You can use them via the module system.
+
+* Look at list of modules: module avail
+* Use specific module: module load module_name (name as listed above)
+
+There are also some software in
+
+/work/projects/nn9305k/bin
+
+but those should be considered secondary.
+
+##Queueing system 
+
+You can run small programs directly on the command line, however, for anything that is expected to take a bit of time, you need to use the queueing system. This system is called slurm. To use this system, what you need is basically to have a wrapper around your command. This wrapper contains options to the queuing system that explains to it how much resources the user expects the program to use. 
+
+You can find an example file for this in the samplefiles directory in the projects area. 
+
+You can also get more information and help on it from UiO:
+
+[http://www.uio.no/tjenester/it/forskning/beregning/abel/mer-om/](http://www.uio.no/tjenester/it/forskning/beregning/abel/mer-om/)
