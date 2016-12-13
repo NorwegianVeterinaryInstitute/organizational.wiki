@@ -20,6 +20,8 @@ Hvis nei: Takk for at du deltok på denne undersøkelsen
        - På instituttets disker
        - I en nettsky
 etc
+ - Behov som bruker
+
 
 
 
