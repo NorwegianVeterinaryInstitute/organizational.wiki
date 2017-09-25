@@ -18,12 +18,15 @@ What is needed to run:
 
      Note, this will only activate conda for the terminal you are in.
 
-2. Activate the ariba environment:
+2. Load necessary modules via `module load`
+
+    These are bowtie2, cd-hit and mummer. At the moment, bowtie2 has to be loaded last of the three in
+    order to work.
+
+3. Activate the ariba environment:
 
     > $ source activate ariba
 
-3. Load necessary modules via `module load`
 
-    These are bowtie2, cd-hit and mummer.
 
 After that, you should be able to use ariba.
