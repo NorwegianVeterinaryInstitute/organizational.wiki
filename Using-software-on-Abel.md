@@ -6,23 +6,24 @@ What is needed to run:
 
 1. Ensure that you have conda in your path:
 
-> $ echo $PATH
+    > $ echo $PATH
 
-This command should show a long line with directories in it, one of these should be /work/projects/nn9305k/src/anaconda3/bin
+    This command should show a long line with directories in it, one of these should be 
+    /work/projects/nn9305k/src/anaconda3/bin
 
-If not, re-copy the bash_login file into your existing .bash_login file (as described in the first time user documentation), log out and log in again. An alternative is to do the following:
+    If not, re-copy the bash_login file into your existing .bash_login file (as described in the first time user 
+    documentation), log out and log in again. An alternative is to do the following:
 
-> $ export $PATH=$PATH:/work/projects/nn9305k/src/anaconda3/bin
+    > $ export $PATH=$PATH:/work/projects/nn9305k/src/anaconda3/bin
 
-Note, this will only activate conda for the terminal you are in.
-
+     Note, this will only activate conda for the terminal you are in.
 
 2. Activate the ariba environment:
 
-> $ source activate ariba
+    > $ source activate ariba
 
 3. Load necessary modules via `module load`
 
-These are bowtie2, cd-hit and mummer.
+    These are bowtie2, cd-hit and mummer.
 
 After that, you should be able to use ariba.
