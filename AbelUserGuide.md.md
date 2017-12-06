@@ -60,7 +60,7 @@ mkdir your_username
 
 while inside the /work/projects/nn9305k/home directory
 
-##  things should be organized
+##  How things should be organized
 
 For things that you expect that only you will use, use the directory you created with your username.
 
