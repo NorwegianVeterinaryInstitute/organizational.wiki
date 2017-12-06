@@ -1,6 +1,6 @@
-#Abel User Guide
+# Abel User Guide
 
-##How to get access
+## How to get access
 
 Apply here:
 [https://www.metacenter.no/user/application/form/notur/](https://www.metacenter.no/user/application/form/notur/)
@@ -18,9 +18,9 @@ Note, by getting a user account, you are agreeing to follow the IT regulations a
  * Send email to Karin, so that she can get you on the internal email list for abel users.
 
   
-##How to access abel:
+## How to access abel
 
-###Windows:
+### Windows:
 
 Download and install the putty program. 
 [www.putty.org](http://www.putty.org/)
@@ -36,17 +36,17 @@ Use a terminal, and the command “ssh abel.uio.no”
 [http://www.ee.surrey.ac.uk/Teaching/Unix/](http://www.ee.surrey.ac.uk/Teaching/Unix/)
   
 
-##Our project area
+## Our project area
 
 Our project allocation is nn9305k, and the directory we live in is:
 
 /work/projects/nn9305k
 
-##On first time login
+## On first time login
 
 Please copy this file like this, the first time you log in:
 
-cp /work/projects/nn9305k/sample_files/bash_login $HOME/.bash_login
+cp /work/projects/nn9305k/samplefiles/bash_login $HOME/.bash_login
 
 Then, log in and out again before doing anything else.
 
@@ -60,7 +60,7 @@ mkdir your_username
 
 while inside the /work/projects/nn9305k/home directory
 
-##How things should be organized
+##  things should be organized
 
 For things that you expect that only you will use, use the directory you created with your username.
 
@@ -76,7 +76,7 @@ Recommended directories for projects are:
 * tmp: this is the play directory. NOTE: this directory may be emptied without warning iff we have space issues
 * logs: log files go here
 
-###Keeping raw data safe
+### Keeping raw data safe
 
 It is often desirable to ensure that nobody can even by accident overwrite or delete raw data. To ensure that raw data is write protected, do the following:
 
@@ -84,7 +84,7 @@ chmod 444 name_of_file
 
 on all data files, that will ensure that you can’t accidentally delete them
 
-###Log files
+### Log files
 
 Humans are terrible at rembering what they have done. It is thus highly recommended that you write down what you have done and why; please, also include your reasoning for decisions, those can often be hard to chase up later.
 
@@ -94,16 +94,16 @@ year_month_date_username.txt
 
 For instance, for karinlag it could be 2016_02_22_karinlag.txt
 
-##Editor
+## Editor
 
 There are several editors available, however, the simplest one to use is probably nano. Type in nano on the command line, and you will see it in the terminal window.
   
-##How to transfer files:
+## How to transfer files
 
 Filezilla is a program that can be used on both on Windows and Mac. This program gives drag-and-drag transfer of files. Please remember, transfer can take a bit of time. 
 
 
-##Software
+## Software
 
 Most of the things you are likely to use are already installed. You can use them via the module system.
 
@@ -116,7 +116,7 @@ There are also some software in
 
 but those should be considered secondary.
 
-##Queueing system 
+## Queueing system 
 
 You can run small programs directly on the command line, however, for anything that is expected to take a bit of time, you need to use the queueing system. This system is called slurm. To use this system, what you need is basically to have a wrapper around your command. This wrapper contains options to the queuing system that explains to it how much resources the user expects the program to use. 
 
