@@ -27,6 +27,10 @@ What is needed to run:
 
     > $ source activate ariba
 
-
+   To test, you should be able to do 
+   
+   > $ ariba -h
+   
+   and not get an error message.
 
 After that, you should be able to use ariba.
