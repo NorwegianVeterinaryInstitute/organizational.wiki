@@ -14,13 +14,13 @@ What is needed to run:
     If not, re-copy the bash_login file into your existing .bash_login file (as described in the first time user 
     documentation), log out and log in again. An alternative is to do the following:
 
-    > $ export $PATH=$PATH:/work/projects/nn9305k/src/anaconda3/bin
+    > $ export PATH=/work/projects/nn9305k/src/anaconda3/bin:$PATH
 
      Note, this will only activate conda for the terminal you are in.
 
 2. Load necessary modules via `module load`
 
-    These are bowtie2, cd-hit and mummer. At the moment, bowtie2 has to be loaded last of the three in
+    These are cd-hit, mummer and bowtie2. At the moment, bowtie2 has to be loaded last of the three in
     order to work.
 
 3. Activate the ariba environment:
