@@ -47,23 +47,14 @@ Our project allocation is nn9305k, and the directory we live in is:
 
 # On first time login
 
-Please copy this file like this, the first time you log in:
+Please follow instructions in 'samplefiles/new_user.txt'.
 
-cp /work/projects/nn9305k/samplefiles/bash_login $HOME/.bash_login
+# NEWS and README file
 
-Then, log in and out again before doing anything else.
+Please read the README file in the project area regularly. Also, NEWS will be posted in the NEWS
+file. Check that one out regularly too.
 
-Second:
-
-Go into /work/projects/nn9305k/home and create a directory which should be named with your username.
-
-I.e. if your username is your_username, do:
-
-mkdir your_username
-
-while inside the /work/projects/nn9305k/home directory
-
-##  How things should be organized
+#  How things should be organized
 
 For things that you expect that only you will use, use the directory you created with your username.
 
