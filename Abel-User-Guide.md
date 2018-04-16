@@ -9,12 +9,16 @@ Use Feide user names if you have it. If not: create your own 7-8 letter username
  * Project is NN9305K	
  * Resource is Abel.	
  
+Your account will be approved by the USIT people and also me within a day or two. You will then have to set your password. Use the instructions in the link below to do that. NOTE: do not reuse either UiO or Vetinst passwords for your Abel account!
+
+* [How to set your password](https://www.sigma2.no/changepassword)
+
+After that, send email to Karin, so that she can get you on the internal email list for abel users.
+
 Note, by getting a user account, you are agreeing to follow the IT regulations at the UiO, since Abel belongs to them. Please read these thoroughly:
 
 [http://www.uio.no/tjenester/it/brukernavn-passord/reglement/](http://www.uio.no/tjenester/it/brukernavn-passord/reglement/)
-  
- * Send email to Karin, so that she can get you on the internal email list for abel users.
-
+ 
   
 # How to access abel
 
@@ -25,15 +29,16 @@ Download and install the putty program.
 You can find a user manual for how to connect here:
 [http://support.suso.com/supki/SSH_Tutorial_for_Windows](http://support.suso.com/supki/SSH_Tutorial_for_Windows)
 
-##Mac:
+## Mac and Linux:
 
-Use a terminal, and the command “ssh abel.uio.no”
+'username' below is your abel username. 
+
+Use a terminal, and the command “ssh username@abel.uio.no”
 
 #Unix introduction sheet
 
 [http://www.ee.surrey.ac.uk/Teaching/Unix/](http://www.ee.surrey.ac.uk/Teaching/Unix/)
   
-
 # Our project area
 
 Our project allocation is nn9305k, and the directory we live in is:
@@ -65,6 +70,7 @@ For things that you expect that only you will use, use the directory you created
 For projects that several people will access, create them in the top directory of the project, i.e. directly under nn9305k.
 
 Note: all common directories should have a README file in them, describing the purpose of the project, and who has access.
+For this you can find a template README file in the samplefiles directory. 
 
 Recommended directories for projects are:
 
@@ -73,6 +79,11 @@ Recommended directories for projects are:
 * scripts: R scripts, python scripts etc should go here
 * tmp: this is the play directory. NOTE: this directory may be emptied without warning iff we have space issues
 * logs: log files go here
+
+
+## Raw data list
+
+We keep a data registry in 'sys/DataRegistry.txt'. Please fill this one out.
 
 ## Keeping raw data safe
 
