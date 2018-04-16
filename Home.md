@@ -14,4 +14,4 @@ For more about this workflow, check the site linked below.
 The Institute has a CPU allocation at the University of Oslo compute Cluster, Abel.
 For how to use Abel, see the guide below.
 
-[[Abel User Guide|AbelUserGuide.md]]
+[[Abel User Guide|AbelUserGuide]]
