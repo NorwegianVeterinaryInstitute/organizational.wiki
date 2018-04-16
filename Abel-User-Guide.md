@@ -34,11 +34,7 @@ You can find a user manual for how to connect here:
 'username' below is your abel username. 
 
 Use a terminal, and the command “ssh username@abel.uio.no”
-
-#Unix introduction sheet
-
-[http://www.ee.surrey.ac.uk/Teaching/Unix/](http://www.ee.surrey.ac.uk/Teaching/Unix/)
-  
+ 
 # Our project area
 
 Our project allocation is nn9305k, and the directory we live in is:
