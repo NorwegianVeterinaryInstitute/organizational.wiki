@@ -68,11 +68,11 @@ Recommended directories for projects are:
 * logs: log files go here
 
 
-## Raw data list
+# Raw data list
 
 We keep a data registry in 'sys/DataRegistry.txt'. Please fill this one out.
 
-## Keeping raw data safe
+# Keeping raw data safe
 
 It is often desirable to ensure that nobody can even by accident overwrite or delete raw data. To ensure that raw data is write protected, do the following:
 
@@ -80,7 +80,7 @@ chmod 444 name_of_file
 
 on all data files, that will ensure that you can’t accidentally delete them
 
-## Log files
+# Log files
 
 Humans are terrible at rembering what they have done. It is thus highly recommended that you write down what you have done and why; please, also include your reasoning for decisions, those can often be hard to chase up later.
 
@@ -90,13 +90,15 @@ year_month_date_username.txt
 
 For instance, for karinlag it could be 2016_02_22_karinlag.txt
 
-## Editor
+# Editor
 
 There are several editors available, however, the simplest one to use is probably nano. Type in nano on the command line, and you will see it in the terminal window.
   
-## How to transfer files
+# How to transfer files
 
 Filezilla is a program that can be used on both on Windows and Mac. This program gives drag-and-drag transfer of files. Please remember, transfer can take a bit of time. 
+
+Note: please register data in the data registry once transferred.
 
 
 # Software
