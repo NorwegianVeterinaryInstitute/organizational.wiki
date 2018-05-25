@@ -70,7 +70,7 @@ Recommended directories for projects are:
 
 # Raw data list
 
-We keep a data registry in 'sys/DataRegistry.txt'. Please fill this one out.
+We keep a data registry in 'DataRegistry.txt'. Please fill this one out.
 
 # Keeping raw data safe
 
