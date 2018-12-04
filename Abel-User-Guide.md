@@ -17,7 +17,7 @@ After that, send email to Karin, so that she can get you on the internal email l
 
 Note, by getting a user account, you are agreeing to follow the IT regulations at the UiO, since Abel belongs to them. Please read these thoroughly:
 
-[https://www.uio.no/om/regelverk/it/it-reglement.html)](https://www.uio.no/om/regelverk/it/it-reglement.html)
+[https://www.uio.no/om/regelverk/it/it-reglement.html](https://www.uio.no/om/regelverk/it/it-reglement.html)
   
 # How to access abel
 
