@@ -121,4 +121,4 @@ You can find an example file for this in the samplefiles directory in the projec
 
 You can also get more information and help on it from UiO:
 
-[http://www.uio.no/tjenester/it/forskning/beregning/abel/mer-om/](http://www.uio.no/tjenester/it/forskning/beregning/abel/mer-om/)
+[https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/queue-system.html](https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/queue-system.html)
