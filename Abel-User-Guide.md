@@ -34,42 +34,32 @@ You can find a user manual for how to connect here:
 
 Use a terminal, and the command “ssh username@abel.uio.no”
  
-# Our project area
+# Our work areas
 
-Our project allocation is nn9305k, and the directory we live in is:
+We have two main work areas:
 
-/work/projects/nn9305k
+/projects/nn9305k: This is the main data area. All project data should be located here. 
+
+/work/projects/nn9305k: This is where common resources, such as programs and common databases should live.
 
 # On first time login
 
-Please follow instructions in 'samplefiles/new_user.txt'.
+Please follow instructions in the main project area 'samplefiles/new_user.txt' file.
 
 # NEWS and README file
 
 Please read the README file in the project area regularly. Also, NEWS will be posted in the NEWS
 file. Check that one out regularly too.
 
-#  How things should be organized
+# Raw data 
 
-For things that you expect that only you will use, use the directory you created with your username.
+All raw data should go into the projects folder called datasets.
 
-For projects that several people will access, create them in the top directory of the project, i.e. directly under nn9305k.
+Under that, you will find a set of directories, one for each type of sequencing. Put your tar file in the appropriate directory, and lock it as described below. Then, unpack it, so that you have an unpacked directory next to it.
 
-Note: all common directories should have a README file in them, describing the purpose of the project, and who has access.
-For this you can find a template README file in the samplefiles directory. 
+Then, log your data as described in the 'DataRegistry.txt' file. Please fill this one out.
 
-Recommended directories for projects are:
-
-* data or rawdata: this is where all source data that will rarely change should go
-* analysis: all analysis should go here
-* scripts: R scripts, python scripts etc should go here
-* tmp: this is the play directory. NOTE: this directory may be emptied without warning iff we have space issues
-* logs: log files go here
-
-
-# Raw data list
-
-We keep a data registry in 'DataRegistry.txt'. Please fill this one out.
+Second, fill out a 'samplefiles/README_datafile', rename it to your README_samplename, and store it next to your raw data file.
 
 # Keeping raw data safe
 
@@ -79,9 +69,25 @@ chmod 444 name_of_file
 
 on all data files, that will ensure that you can’t accidentally delete them
 
+#  How things should be organized
+
+For things that you expect that only you will use, use the projects home directory you created with your username.
+
+For projects that several people will access, create them in the top directory of the project, i.e. directly under nn9305k.
+
+Note: all common directories should have a README file in them, describing the purpose of the project, and who has access.
+For this you can find a template README file in the samplefiles directory. 
+
+Recommended directories for projects are:
+
+* analysis: all analysis should go here
+* scripts: R scripts, python scripts etc should go here
+* tmp: this is the play directory. NOTE: this directory may be emptied without warning iff we have space issues
+* logs: log files go here
+
 # Log files
 
-Humans are terrible at rembering what they have done. It is thus highly recommended that you write down what you have done and why; please, also include your reasoning for decisions, those can often be hard to chase up later.
+Humans are terrible at remembering what they have done. It is thus highly recommended that you write down what you have done and why; please, also include your reasoning for decisions, those can often be hard to chase up later.
 
 Log files go in the log directory. I recommend you create one per day, and that you name the file like this:
 
@@ -102,7 +108,13 @@ Note: please register data in the data registry once transferred.
 
 # Software
 
-Most of the things you are likely to use are already installed. You can use them via the module system.
+We have two ways of using software, either through conda, or through modules.
+
+## Conda
+
+To see what we have installed via conda, check out 'conda env list'. This software can be activated either with a 'conda activate name' or 'source activate name', depending on the package.
+
+## Modules
 
 * Look at list of modules: module avail
 * Use specific module: module load module_name (name as listed above)
