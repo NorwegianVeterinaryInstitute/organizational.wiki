@@ -48,7 +48,7 @@ Please follow instructions in the main work area `work/projects/nn9305k/samplefi
 
 # NEWS and README file
 
-Please read the README file in the project area regularly. Also, NEWS will be posted in the NEWS
+Please read the README file in the work area `work/projects/nn9305k/` regularly. Also, NEWS will be posted in the NEWS
 file. Check that one out regularly too.
 
 # Raw data 
