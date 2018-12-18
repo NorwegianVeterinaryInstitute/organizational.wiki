@@ -44,7 +44,7 @@ We have two main work areas:
 
 # On first time login
 
-Please follow instructions in the main project area 'samplefiles/new_user.txt' file.
+Please follow instructions in the main work area 'samplefiles/new_user.txt' file.
 
 # NEWS and README file
 
