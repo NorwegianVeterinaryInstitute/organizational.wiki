@@ -166,4 +166,4 @@ You can also get more information and help on it from UiO:
 [https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/queue-system.html](https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/queue-system.html)
 
 [Transferring data Abel page]:https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/data.html#toc7
-[Bioinformatic course]:https://github.com/NorwegianVeterinaryInstitute/BioinfTraining/edit/master/working_with_hpc.md
+[Bioinformatic course]:https://github.com/evezeyl/BioinfTraining/blob/master/working_with_hpc.md
