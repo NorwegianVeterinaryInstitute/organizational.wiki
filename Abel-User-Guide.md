@@ -59,7 +59,7 @@ You can add shortcuts to those paths using `alias`command. Open `.bash_login`and
 alias cdproj='cd /projects/nn9305k' 
 alias cdwork='cd /work/projects/nn9305k' 
 ```
-#to activate type: `source ~/.bash_login` - or logout and in again. Check if commands work and if they send you to the correct path `pwd`
+To activate type: `source ~/.bash_login` - or logout and in again. Check if commands do the work: if they send you to the correct path `pwd`
 
 # Raw data 
 
@@ -133,8 +133,8 @@ There are several editors available, however, the simplest one to use is probabl
 
 Filezilla is a program that can be used on both on Windows and Mac. This program gives drag-and-drag transfer of files. Please remember, transfer can take a bit of time. 
 
-Note: please register data in the data registry once transferred.
-
+Note: please register data in the data registry once transferred. 
+You can also look at [Transferring data Abel page] and at the [Bioinformatic course] setup page, also to check if you files transferred correctly.
 
 # Software
 
@@ -164,3 +164,6 @@ You can find an example file for this in the samplefiles directory in the projec
 You can also get more information and help on it from UiO:
 
 [https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/queue-system.html](https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/queue-system.html)
+
+[Transferring data Abel page]:https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/data.html#toc7
+[Bioinformatic course]:https://github.com/NorwegianVeterinaryInstitute/BioinfTraining/edit/master/working_with_hpc.md
