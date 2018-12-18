@@ -54,14 +54,25 @@ Please read the `README` file in the work area: `/work/projects/nn9305k/` regula
 
 All **raw data** should go into the projects folder called datasets: `/projects/nn9305k/datasets` .
 
-Under that, you will find a set of directories, one for each type of sequencing. Put your tar file in the appropriate directory, and lock it (*setting user permissions*) as described below. Then, unpack it, so that you have an unpacked directory next to it (*keep both files in your directory*).
+Under that, you will find a set of directories, one for each type of sequencing. 
 
-Then, log your data as described in the `DataRegistry.txt` file. Please fill this one out.
+First: 
+> [ ] Put your tar file in the appropriate directory, and 
 
-Second, fill out a `work/projects/nn9305/samplefiles/README_datafile`
+> [ ] lock it (*setting user permissions*) as described below. Then, 
 
-rename it to your README_samplename, and store it next to your raw data file `/projects/nn9305k/datasets/"data_type"`.
-> NB: `data_type` is either `metagenomics`, `transcriptomics` or `wgs`.
+> [ ] unpack it, so that you have an unpacked directory next to it (*keep both files in your directory*). Then, 
+
+> [ ] log your data as described in the `DataRegistry.txt` file. **Please fill this one out.**
+
+Second,
+> [ ] fill out a `work/projects/nn9305/samplefiles/README_datafile`
+
+> [ ] rename it to your `samplename_Date*(YYYYMMDD)*_README`, and 
+
+> [ ] store it next to your raw data file `/projects/nn9305k/datasets/"data_type"`. 
+
+> NB: `data_type` is either `metagenomics`, `transcriptomics` or `wgs`. 
 
 # Keeping raw data safe (setting user permissions)
 
