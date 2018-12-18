@@ -50,6 +50,17 @@ Please follow instructions in the main work area: `/work/projects/nn9305k/sample
 
 Please read the `README` file in the work area: `/work/projects/nn9305k/` regularly. Also, NEWS will be posted in the `NEWS` file. Check that one out regularly too.
 
+#Configuring shortcuts commands to work and project folders
+
+in your *"home-home"*:`usit/abel/u1/username` : ls -a' you should see a file: `.bash_login`
+
+You can add shortcuts to those paths using `alias`command. Open `.bash_login`and type your commands **right before** the `unmask ...` line. Ex.
+```
+alias cdproj='cd /projects/nn9305k' 
+alias cdwork='cd /work/projects/nn9305k' 
+```
+#to activate type: `source ~/.bash_login` - or logout and in again. Check if commands work and if they send you to the correct path `pwd`
+
 # Raw data 
 
 All **raw data** should go into the projects folder called datasets: `/projects/nn9305k/datasets` .
