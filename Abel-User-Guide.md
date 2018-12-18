@@ -38,36 +38,44 @@ Use a terminal, and the command “ssh username@abel.uio.no”
 
 We have two main work areas:
 
-/projects/nn9305k: This is the main data area. All project data should be located here. 
+`/projects/nn9305k`: This is the main data area. All project data should be located here. 
 
-/work/projects/nn9305k: This is where common resources, such as programs and common databases should live.
+`/work/projects/nn9305k`: This is where common resources, such as programs and common databases should live.
 
 # On first time login
 
-Please follow instructions in the main work area `work/projects/nn9305k/samplefiles/new_user.txt` file.
+Please follow instructions in the main work area: `/work/projects/nn9305k/samplefiles/new_user.txt` file.
 
 # NEWS and README file
 
-Please read the README file in the work area `work/projects/nn9305k/` regularly. Also, NEWS will be posted in the NEWS
-file. Check that one out regularly too.
+Please read the `README` file in the work area: `/work/projects/nn9305k/` regularly. Also, NEWS will be posted in the `NEWS` file. Check that one out regularly too.
 
 # Raw data 
 
-All raw data should go into the projects folder called datasets.
+All **raw data** should go into the projects folder called datasets: `/projects/nn9305k/datasets` .
 
-Under that, you will find a set of directories, one for each type of sequencing. Put your tar file in the appropriate directory, and lock it as described below. Then, unpack it, so that you have an unpacked directory next to it.
+Under that, you will find a set of directories, one for each type of sequencing. Put your tar file in the appropriate directory, and lock it (*setting user permissions*) as described below. Then, unpack it, so that you have an unpacked directory next to it (*keep both files in your directory*).
 
-Then, log your data as described in the 'DataRegistry.txt' file. Please fill this one out.
+Then, log your data as described in the `DataRegistry.txt` file. Please fill this one out.
 
-Second, fill out a 'samplefiles/README_datafile', rename it to your README_samplename, and store it next to your raw data file.
+Second, fill out a `work/projects/nn9305/samplefiles/README_datafile`
 
-# Keeping raw data safe
+rename it to your README_samplename, and store it next to your raw data file `/projects/nn9305k/datasets/"data_type"`.
+> NB: `data_type` is either `metagenomics`, `transcriptomics` or `wgs`.
+
+# Keeping raw data safe (setting user permissions)
 
 It is often desirable to ensure that nobody can even by accident overwrite or delete raw data. To ensure that raw data is write protected, do the following:
 
-chmod 444 name_of_file
+`chmod 444 name_of_file`
 
 on all data files, that will ensure that you can’t accidentally delete them
+
+> Reminder: looking at data permissions: `ls -l` . Reading permissions: `type` `user` `group `  `all `.
+   > - 1 character: `type`:  `d` directory. `-` file.
+   > - 3 characters: of each`user` (you), group (other members of group defined) , all (everyone else). 
+   > - `r` read, `w` write, `x` execute `-` no permission
+
 
 #  How things should be organized
 
@@ -80,10 +88,10 @@ For this you can find a template README file in the samplefiles directory.
 
 Recommended directories for projects are:
 
-* analysis: all analysis should go here
-* scripts: R scripts, python scripts etc should go here
-* tmp: this is the play directory. NOTE: this directory may be emptied without warning iff we have space issues
-* logs: log files go here
+* `analysis`: all analysis should go here
+* `scripts`: R scripts, python scripts etc should go here
+* `tmp`: this is the play directory. NOTE: this directory may be emptied without warning iff we have space issues
+* `logs`: log files go here
 
 # Log files
 
