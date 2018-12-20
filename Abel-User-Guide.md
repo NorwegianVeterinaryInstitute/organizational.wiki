@@ -50,7 +50,7 @@ Please follow instructions in the main work area: `/work/projects/nn9305k/sample
 
 Please read the `README` file in the work area: `/work/projects/nn9305k/` regularly. Also, NEWS will be posted in the `NEWS` file. Check that one out regularly too.
 
-#Configuring shortcuts commands to work and project folders
+#### Configuring shortcuts commands to work and project folders
 
 in your *"home-home"*:`usit/abel/u1/username` : ls -a' you should see a file: `.bash_login`
 
@@ -85,13 +85,13 @@ Second,
 
 > NB: `data_type` is either `metagenomics`, `transcriptomics` or `wgs`. 
 
-# Keeping raw data safe (setting user permissions)
+# Keeping raw data safe 
 
 It is often desirable to ensure that nobody can even by accident overwrite or delete raw data. To ensure that raw data is write protected, do the following:
 
 `chmod 444 name_of_file`
 
-on all data files, that will ensure that you can’t accidentally delete them
+on all data files, that will ensure that you can’t accidentally delete them (by setting appropriate user [permissions])
 
 > Reminder: looking at data permissions: `ls -l` . Reading permissions: `type` `user` `group `  `all `.
    > - 1 character: `type`:  `d` directory. `-` file.
@@ -167,3 +167,4 @@ You can also get more information and help on it from UiO:
 
 [Transferring data Abel page]:https://www.uio.no/english/services/it/research/hpc/abel/help/user-guide/data.html#toc7
 [Bioinformatic course]:https://github.com/evezeyl/BioinfTraining/blob/master/working_with_hpc.md
+[permissions]:http://swcarpentry.github.io/shell-extras/04-permissions/
