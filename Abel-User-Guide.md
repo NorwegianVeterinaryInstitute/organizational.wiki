@@ -54,7 +54,7 @@ Please read the `README` file in the work area: `/work/projects/nn9305k/` regula
 
 in your *"home-home"*:`usit/abel/u1/username` : ls -a' you should see a file: `.bash_login`
 
-You can add shortcuts to those paths using `alias`command. Open `.bash_login`and type your commands **right before** the `unmask ...` line. Ex.
+You can add shortcuts to those paths using `alias`command. Open `.bash_login`and type your commands **right before** the `umask ...` line. Ex.
 ```
 alias cdproj='cd /projects/nn9305k' 
 alias cdwork='cd /work/projects/nn9305k' 
