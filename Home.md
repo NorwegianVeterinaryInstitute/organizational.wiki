@@ -13,3 +13,7 @@ The Institute has a CPU allocation at the University of Oslo compute Cluster, Ab
 For how to use Abel, see the guide below.
 
 [[Abel User Guide|Abel User Guide]]
+
+Regarding SLURM and HPC and abel, the Abel people run a course twice a year. [For the 2019 session, go to these pages](https://www.uio.no/english/services/it/research/events/hpc_for_research_may2019.html)
+
+The Bioinformatics people at CEES also have a [very useful guide that is worth checking out.](https://github.com/uio-cees/hpc/wiki) 
