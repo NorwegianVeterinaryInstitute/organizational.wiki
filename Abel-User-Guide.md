@@ -32,7 +32,7 @@ You can find a user manual for how to connect here:
 
 'username' below is your abel username. 
 
-Use a terminal, and the command “ssh username@abel.uio.no”
+Use a terminal, and the command `ssh username@abel.uio.no`
  
 # Our work areas
 
@@ -121,9 +121,9 @@ Humans are terrible at remembering what they have done. It is thus highly recomm
 
 Log files go in the log directory. I recommend you create one per day, and that you name the file like this:
 
-year_month_date_username.txt
+**year_month_date_username.txt**
 
-For instance, for karinlag it could be 2016_02_22_karinlag.txt
+For instance, for karinlag it could be **2016_02_22_karinlag.txt**
 
 # Editor
 
@@ -142,24 +142,24 @@ We have two ways of using software, either through conda, or through modules.
 
 ## Conda
 
-To see what we have installed via conda, check out 'conda env list'. This software can be activated either with a 'conda activate name' or 'source activate name', depending on the package.
+To see what we have installed via conda, check out `conda env list`. This software can be activated either with a `conda activate name` or `source activate name`, depending on the package.
 
 ## Modules
 
-* Look at list of modules: module avail
-* Use specific module: module load module_name (name as listed above)
+* Look at list of modules: `module avail`
+* Use specific module: `module load module_name` (name as listed above)
 
 There are also some software in
 
-/work/projects/nn9305k/bin
+`/work/projects/nn9305k/bin`
 
 but those should be considered secondary.
 
-# Queueing system 
+# Queuing system 
 
-You can run small programs directly on the command line, however, for anything that is expected to take a bit of time, you need to use the queueing system. This system is called slurm. To use this system, what you need is basically to have a wrapper around your command. This wrapper contains options to the queuing system that explains to it how much resources the user expects the program to use. 
+You can run small programs directly on the command line, however, for anything that is expected to take a bit of time, you need to use the queuing system. This system is called **SLURM**. To use this system, what you need is basically to have a wrapper around your command. This wrapper contains options to the queuing system that explains to it how much resources the user expects the program to use. 
 
-You can find an example file for this in the samplefiles directory in the projects area. 
+You can find an example file for this in the `samplefiles` directory in the projects area. 
 
 You can also get more information and help on it from UiO:
 
