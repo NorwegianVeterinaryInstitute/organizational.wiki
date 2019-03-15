@@ -44,3 +44,9 @@ This new RStudio window that `usethis::create_package` gave us runs an entirely 
 # Building the package
 
 Finally, run `devtools::build(binary = TRUE)` to compile the package. It will be put in a .zip file right next to your package root folder. The folder in that .zip file can now be copied into wherever R puts its libraries and be imported as you would import any other package.
+
+# Going further
+
+[R packages book](http://r-pkgs.had.co.nz/)
+
+[R extension manual](https://cran.r-project.org/doc/manuals/R-exts.html#The-DESCRIPTION-file)
