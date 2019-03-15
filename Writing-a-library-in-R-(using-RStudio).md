@@ -41,4 +41,6 @@ The documentation is contained in all lines beginning with `#'`. At the top is a
 
 This new RStudio window that `usethis::create_package` gave us runs an entirely new R session, so we need to `library(devtools)` again. Once you have, you can run `devtools::document()` to have `devtools` look through all your documentation and make the necessary changes to the contents of the "man" folder and "NAMESPACE" file.
 
+# Building the library
+
 Finally, run `devtools::build(binary = TRUE)` to build the library (specifically for your computer). It will be put in a .zip file right next to your library folder. The folder in that .zip file can now be copied into wherever R puts its libraries and be imported as you would import any other library.
