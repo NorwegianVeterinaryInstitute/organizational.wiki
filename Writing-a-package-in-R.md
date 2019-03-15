@@ -17,7 +17,7 @@ and save that in the file "R/hello_world.R".
 
 # Documentation
 
-The `devtools` approach lets you document each function in the function script itself, and it will construct the documentation files for you. With documentation our example now looks as follows:
+The `devtools` package lets you document each function in the function script itself, and it will construct the documentation files for you. With documentation our example now looks as follows:
 
     #' Prints a short message
     #'
