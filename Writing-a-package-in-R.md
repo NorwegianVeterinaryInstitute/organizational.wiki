@@ -1,6 +1,6 @@
 # Package skeleton
 
-In RStudio, install the `devtools` package using `install.packages("devtools")`, then import it using `library(devtools)`. This package has recently gone through some changes so many guides on the internet are outdated.
+In RStudio, install the `devtools` package using `install.packages("devtools")`, then import it using `library(devtools)`. This package has recently gone through some changes so many guides on the internet are outdated (or at least deprecated).
 
 Call `usethis::create_package(folder_address)` where `folder_address` is the address of your package project, including the name of your package as the last folder (for instance, `C:/My_R_libs/helloWorld`). This will construct a suitable file structure for you, and open a new window of RStudio with working directory set to the root of your project. R code goes in the "R" folder, and documentation goes in the "man" folder. The "DESCRIPTION" file contains some metadata and can be edited to be more accurate. The "NAMESPACE" file details which of our functions will be exposed to users of our package. `devtools` will handle the "NAMESPACE" file and "man" folder.
 
