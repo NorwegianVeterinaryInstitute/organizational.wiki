@@ -29,7 +29,7 @@ The `devtools` package lets you document each function in the function script it
     
     hello_world <- function(name)
     {
-      print(paste0("Listen, ", name, ". You're a jerk"))
+      print(paste0("Hello, ", name, ". Nice to meet you!"))
     }
 
 The documentation is contained in all lines beginning with `#'`. At the top is a brief summary followed by a description of what the function does. Then comes a few tags. 
