@@ -1,4 +1,4 @@
-**Instructions and sample submission form can be downloaded** [here](https://www.sequencing.uio.no/forms/samplesubmissionforms.html)
+**Instructions and sample submission forms can be downloaded** [here](https://www.sequencing.uio.no/forms/samplesubmissionforms.html)
 
 Important: Do not use buffers containing EDTA for sample preparation. (See instructions).
 You have to read the instructions that so that you sample quality and preparation meets the requirement (no cheat sheet for that). 
